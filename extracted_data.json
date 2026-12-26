@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "items": {
+    "decisions": [
+      {
+        "title": "AI-powered Game Development",
+        "summary": "Utilize AI for item generation, crafting, and appraisal, creating an infinite crafting workshop game.",
+        "source_file": "product.md"
+      },
+      {
+        "title": "Real-time Multiplayer",
+        "summary": "Implement WebSocket-based client-server architecture for seamless multiplayer experience.",
+        "source_file": "product.md"
+      },
+      {
+        "title": "AWS Bedrock Models",
+        "summary": "Choose AWS Bedrock models (Nova Pro, Claude Sonnet 3.7/4) for various AI-driven tasks.",
+        "source_file": "product.md"
+      },
+      {
+        "title": "Root Level Organization",
+        "summary": "Define the top-level structure with dedicated directories for client, server, item-images, documentation, scripts, Docker, and a development launcher script.",
+        "source_file": "structure.md"
+      },
+      {
+        "title": "Client Structure",
+        "summary": "Organize the client codebase with directories for Vue components, game logic systems, Pinia state management, page-level components, utilities, static assets, and Infrastructure as Code.",
+        "source_file": "structure.md"
+      },
+      {
+        "title": "Server Structure",
+        "summary": "Structure the server codebase with directories for WebSocket handlers, AI integration, data persistence, utilities, Infrastructure as Code, and unit tests.",
+        "source_file": "structure.md"
+      },
+      {
+        "title": "Item Images Service Structure",
+        "summary": "Arrange the item-images service with directories for HTTP request handlers, core image generation logic, vector database integration, and Infrastructure as Code.",
+        "source_file": "structure.md"
+      },
+      {
+        "title": "Frontend Systems Architecture",
+        "summary": "Implement a system-based architecture for the client, with independent systems for WebSocket communication, physics, game object tracking, and item/inventory management.",
+        "source_file": "structure.md"
+      },
+      {
+        "title": "Message-Driven Communication",
+        "summary": "Use WebSocket messages with consistent naming patterns, organize server handlers by message type, and maintain reactive state through event-driven frontend updates.",
+        "source_file": "structure.md"
+      },
+      {
+        "title": "Infrastructure as Code",
+        "summary": "Provide an `iac/` directory for each service, containing CloudFormation templates, deployment scripts, and environment configurations.",
+        "source_file": "structure.md"
+      },
+      {
+        "title": "Testing Structure",
+        "summary": "Place server tests alongside source code in `__tests__/` directories, use Vitest with Vue Test Utils for client tests, and configure tests in package.json files.",
+        "source_file": "structure.md"
+      },
+      {
+        "title": "File Naming Conventions",
+        "summary": "Apply specific naming conventions for files, components, message types, variables, functions, and interfaces.",
+        "source_file": "structure.md"
+      },
+      {
+        "title": "Runtime & Build System",
+        "summary": "Bun, Docker/Podman, TypeScript",
+        "source_file": "tech.md"
+      },
+      {
+        "title": "Frontend (Client)",
+        "summary": "Vue.js 3, Pinia, Vite, Vue Router, Vitest",
+        "source_file": "tech.md"
+      },
+      {
+        "title": "Backend (Server)",
+        "summary": "Bun WebSocket Server, AWS SDK, Sharp, Redis",
+        "source_file": "tech.md"
+      },
+      {
+        "title": "AWS Services",
+        "summary": "Amazon Bedrock, DynamoDB, Amazon Cognito, S3 + CloudFront, MemoryDB",
+        "source_file": "tech.md"
+      },
+      {
+        "title": "Code Quality",
+        "summary": "ESLint, Prettier, TypeScript, Vitest",
+        "source_file": "tech.md"
+      }
+    ],
+    "rules": [
+      {
+        "rule": "kebab-case for file names, component names, and message types",
+        "scope": "File and component naming",
+        "source_file": "structure.md"
+      },
+      {
+        "rule": "camelCase for JavaScript/TypeScript variables and functions",
+        "scope": "Variable and function naming",
+        "source_file": "structure.md"
+      },
+      {
+        "rule": "PascalCase for Vue components and TypeScript interfaces",
+        "scope": "Component and interface naming",
+        "source_file": "structure.md"
+      },
+      {
+        "rule": "Use .ts and .js extensions for TypeScript and JavaScript files",
+        "scope": "File extensions",
+        "source_file": "structure.md"
+      },
+      {
+        "rule": "Start both client and server in development mode",
+        "scope": "Root Level",
+        "source_file": "tech.md"
+      },
+      {
+        "rule": "Install dependencies across all packages",
+        "scope": "Root Level",
+        "source_file": "tech.md"
+      },
+      {
+        "rule": "Start development server",
+        "scope": "Client",
+        "source_file": "tech.md"
+      },
+      {
+        "rule": "Production build",
+        "scope": "Client",
+        "source_file": "tech.md"
+      },
+      {
+        "rule": "Preview production build",
+        "scope": "Client",
+        "source_file": "tech.md"
+      },
+      {
+        "rule": "Run unit tests",
+        "scope": "Client",
+        "source_file": "tech.md"
+      },
+      {
+        "rule": "Lint and fix code",
+        "scope": "Client",
+        "source_file": "tech.md"
+      },
+      {
+        "rule": "Format code with Prettier",
+        "scope": "Client",
+        "source_file": "tech.md"
+      },
+      {
+        "rule": "Start server with hot reload",
+        "scope": "Server",
+        "source_file": "tech.md"
+      },
+      {
+        "rule": "Run tests with JUnit output",
+        "scope": "Server",
+        "source_file": "tech.md"
+      },
+      {
+        "rule": "Setup local DynamoDB tables",
+        "scope": "Server",
+        "source_file": "tech.md"
+      },
+      {
+        "rule": "Deploy Cognito resources",
+        "scope": "Infrastructure Setup",
+        "source_file": "tech.md"
+      },
+      {
+        "rule": "Start containerized stack",
+        "scope": "Infrastructure Setup",
+        "source_file": "tech.md"
+      },
+      {
+        "rule": "Bootstrap local DynamoDB (first time only)",
+        "scope": "Infrastructure Setup",
+        "source_file": "tech.md"
+      }
+    ],
+    "warnings": []
+  }
+}
