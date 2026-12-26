@@ -1,6 +1,5 @@
 # Project_SAI_2
-RAG &amp; Event-Driven Router Workflow using LlamaIndex, Cohere, Pinecone, and Gradio with structured JSON extraction.
-# Project_SAI_2
+RAG &; Event-Driven Router Workflow using LlamaIndex, Cohere, Pinecone, and Gradio with structured JSON extraction.
 
 מערכת שאלות-תשובות חכמה (RAG) המבוססת על **Event-Driven Workflow** ו-**Router**, שבניתי עם **LlamaIndex**, **Cohere**, **Pinecone** ו-**Gradio**.
 
